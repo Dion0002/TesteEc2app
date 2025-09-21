@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AWS Web App</title>
+</head>
+<body>
+  <h1>Submit Name</h1>
+  <form method="POST" action="/submit">
+    <input type="text" name="name" placeholder="Enter your name" required />
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Submissions:</h2>
+  <ul>
+    <% submissions.forEach(sub => { %>
+      <li><%= sub.name %></li>
+    <% }) %>
+  </ul>
+</body>
+</html>
